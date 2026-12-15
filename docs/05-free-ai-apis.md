@@ -12,7 +12,7 @@ You don't need a paid OpenAI account to put AI in your app. Several providers ha
 | **GitHub Models** | [github.com/marketplace/models](https://github.com/marketplace/models) | via GitHub token | Try many models with your GitHub account. |
 | **Cloudflare Workers AI** | [developers.cloudflare.com/workers-ai](https://developers.cloudflare.com/workers-ai/) | Workers binding or REST | Daily free allowance; great if you deploy on Cloudflare. |
 
-> Free limits change constantly (Google cut its free tier sharply in 2026). Treat any single free provider as unreliable and **set up a fallback**. The community-maintained list [cheahjs/free-llm-api-resources](https://github.com/cheahjs/free-llm-api-resources) tracks current limits.
+> Free limits change constantly (Google cut its free tier sharply in 2026). Treat any single free provider as unreliable and **set up a fallback**. The community-maintained list [mnfst/awesome-free-llm-apis](https://github.com/mnfst/awesome-free-llm-apis) tracks current limits.
 >
 > Anthropic (Claude) and OpenAI don't offer standing free API tiers — use them when you have credits.
 
