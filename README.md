@@ -167,7 +167,7 @@ These are public examples to learn from, not universal drop-in configs. Review e
 | 55 | [Cloudflare Workers AI](https://developers.cloudflare.com/workers-ai/) | Run models at the edge; daily free allowance. | 🟢 |
 | 56 | [Hugging Face Inference Providers](https://huggingface.co/docs/inference-providers) | Access thousands of open models. | 🟢 |
 | 57 | [Ollama](https://ollama.com) | Run open models on your own computer (needs 8 GB+ RAM). | 🆓 |
-| 58 | [free-llm-api-resources](https://github.com/cheahjs/free-llm-api-resources) | Community-maintained list of current free LLM limits. | 🆓 |
+| 58 | [awesome-free-llm-apis](https://github.com/mnfst/awesome-free-llm-apis) | Community-maintained list of current free LLM limits. | 🆓 |
 | 59 | [Claude API docs](https://docs.claude.com) | Anthropic's API (paid; great docs and prompt guides). | 💳 |
 | 60 | [OpenAI API docs](https://platform.openai.com/docs) | OpenAI's API (paid). | 💳 |
 
